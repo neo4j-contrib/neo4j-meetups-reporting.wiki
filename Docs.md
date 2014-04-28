@@ -1160,9 +1160,14 @@ The image below shows an example meta-model for the graph-based analytics Neo4j 
 
 This section covers scheduled data import services from an external REST API. 
 
+* [System Diagram](#system-diagram)
 * [Setup](#setup-2)
 * [Dependencies](#dependencies-2)
 * [Project Files](#project-files-2)
+
+## System Diagram
+
+![Data Import Scheduler System Diagram](https://raw.githubusercontent.com/kbastani/meetup-analytics/master/docs/images/Graph-based%20Analytics%20Platform%20-%20Import%20Scheduler%20Diagram.png "Data Import Scheduler System Diagram")
 
 ## Setup
 
