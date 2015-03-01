@@ -1,4 +1,4 @@
-# Graph-based Analytics Platform
+# Graph-based Meetup Reporting
 
 Welcome to the docs page for this project. This project is meant to be a sample application for building an end-to-end analytics platform using the *Neo4j* graph database. In addition to Neo4j, this project uses the *Node.js* software platform for each of its modules. The modules in this project include a web-based dashboard with charts, a documented REST API, and scheduled data import services into Neo4j.
 
